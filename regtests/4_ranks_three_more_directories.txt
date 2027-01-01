@@ -1,0 +1,67 @@
+reg2.done
+## kp-2
+    Ar_1.inp                                                                                         -           OK (   6.65 sec)
+    Ar_2.inp                                                                              -1054.836247           OK (   2.97 sec)
+    Ar_3.inp                                                                              -1055.303716           OK (   2.90 sec)
+    Al_1_4.inp                                                                            -8.279315966           OK (   5.71 sec)
+    Al_1_4_mp.inp                                                                          -8.27878773           OK (   5.89 sec)
+    Al_1_4_mv.inp                                                                         -8.279161634           OK (   5.77 sec)
+    H_sym.inp                                                                                        -           OK (   3.10 sec)
+    cc1.inp                                                                                -45.6476139           OK (   6.22 sec)
+    cc2.inp                                                                                -46.0362557           OK (   6.12 sec)
+    C_bs.inp                                                                               -11.3448794           OK (   3.79 sec)
+    C_band1.inp                                                                           -45.08915811           OK (   4.47 sec)
+    C_band2.inp                                                                           -45.08915811           OK (   4.21 sec)
+    C_band3.inp                                                                           -45.08903831           OK (   4.96 sec)
+    ccn1.inp                                                                                   12.8455           OK (   4.19 sec)
+    ccn2.inp                                                                                   12.8456           OK (   4.47 sec)
+    ccn3.inp                                                                                    3.7586           OK (   3.52 sec)
+    ccn4.inp                                                                                    3.7586           OK (   3.56 sec)
+    cc2_lri.inp                                                                           -55.63725191           OK (   5.46 sec)
+    cc2_lri_kpsym.inp                                                                     -55.63725191           OK (   5.40 sec)
+    GaAs_eps_ppnl.inp                                                                     -80.92689544           OK (   4.29 sec)
+<<< QS/regtest-kp-2 (1 of 1) done in 93.65 sec
+Number of FAILED  tests 0
+Number of WRONG   tests 0
+Number of CORRECT tests 20
+## moments-kpoints
+    C2_pbe_scf_kp.inp                                                                            0.544           OK (   6.08 sec)
+    C2_pbe_moment_kp.inp                                                                         0.344           OK (   3.82 sec)
+    C2_pbe_moment_kpset.inp                                                                       7100           OK (   3.50 sec)
+    CrSBr_open_shell.inp                                                                        0.0298           OK (   3.56 sec)
+    BiSb_soc_moment_kpset.inp:Dipole_SOC_file                                                      1.7           OK (   4.58 sec)
+    BiSb_soc_moment_kpset.inp:BC_SOC_file                                                        -48.1           OK
+<<< QS/regtest-moments-kpoints (1 of 1) done in 21.55 sec
+Number of FAILED  tests 0
+Number of WRONG   tests 0
+Number of CORRECT tests 6
+## plus_u-kp
+    H2O-rks-diag_kpforce.inp                                                             0.01835237635           OK (   5.74 sec)
+    H2O-rks-diag_kpforce-mulliken.inp                                                    0.04212677845           OK (   5.83 sec)
+    H2O-rks-diag_kpforce-lowdin.inp                                                      0.06936381363           OK (   5.05 sec)
+    H2O-rks-diag_kpforce-tensorial.inp                                                    0.0115448218           OK (   4.72 sec)
+    H2O-rks-ot_kpforce.inp                                                               0.01777706624           OK (   5.04 sec)
+    H2O-rks-ot_kpforce-mulliken.inp                                                      0.04212675806           OK (   5.04 sec)
+    H2O-rks-ot_kpforce-lowdin.inp                                                        0.06936388451           OK (   5.16 sec)
+    H2O-rks-ot_kpforce-tensorial.inp                                                     0.01152784031           OK (   6.03 sec)
+    H2O-uks-diag_kpforce.inp                                                             0.01835209324           OK (   5.80 sec)
+    H2O-uks-diag_kpforce-mulliken.inp                                                    0.04212634663           OK (   5.74 sec)
+    H2O-uks-diag_kpforce-lowdin.inp                                                      0.06936421704           OK (   5.24 sec)
+    H2O-uks-diag_kpforce-tensorial.inp                                                    0.0115447024           OK (   5.72 sec)
+    H2O-uks-ot_kpforce.inp                                                               0.01780923487           OK (   6.09 sec)
+    H2O-uks-ot_kpforce-mulliken.inp                                                      0.04176218613           OK (   4.89 sec)
+    H2O-uks-ot_kpforce-lowdin.inp                                                        0.06914004882           OK (   4.94 sec)
+    H2O-uks-ot_kpforce-tensorial.inp                                                     0.01154496792           OK (   4.75 sec)
+    H2O-stress-kp-mulliken.inp:M024                                                      0.03266057341           OK (   5.14 sec)
+    H2O-stress-kp-mulliken.inp:DEBUG_stress_sum                                            2.77507e-07           OK
+    H2O-stress-kp-mulliken_charges.inp:M024                                              0.02766900865           OK (   5.10 sec)
+    H2O-stress-kp-mulliken_charges.inp:DEBUG_stress_sum                                     1.5484e-07           OK
+    H2O-stress-kp-lowdin.inp:M024                                                        0.02821423862           OK (   5.08 sec)
+    H2O-stress-kp-lowdin.inp:DEBUG_stress_sum                                              1.80959e-07           OK
+    H2O-stress-kp-tensorial.inp:M024                                                     0.01252854309           OK (   4.85 sec)
+    H2O-stress-kp-tensorial.inp:DEBUG_stress_sum                                           1.74828e-07           OK
+    H2O-u_ramping-kp-lowdin.inp                                                            -17.1233414           OK (   2.83 sec)
+<<< QS/regtest-plus_u-kp (1 of 1) done in 108.79 sec
+Number of FAILED  tests 0
+Number of WRONG   tests 0
+Number of CORRECT tests 25
