@@ -9,12 +9,16 @@ Systems: MoS₂ monolayer, PBE, TZVP-MOLOPT basis sets, 15 SCF steps. The SCF is
 
 ![Run time](kpoint_groups_MoS2.png)
 
+Time of the expensive steps on 4 nodes with the current CP2K master, the first version and the current version of the pull request, with `RSKP_TRANSFORM GEMM` (default) and `FFT` (mean of two runs, black marks: single runs; the same for one node: `all_steps_1_node.png`):
+
+![Expensive steps on 4 nodes](all_steps_4_nodes.png)
+
 In both folders:
 
 * `run.inp`: input, `job.sh`: job script.
 * `cp2k_master_<N>_nodes_run<i>`: the current CP2K master of 1 January 2027 (f5b345592).
 * `this_pull_request_<N>_nodes_run<i>`: the same source with the pull request.
-* `this_pull_request_first_version_<N>_nodes_run<i>`: the same source with the first version of the pull request, in which the first k-point group still received all real-space matrices and passed them on to the other groups (`rskp_capture`). Not shown in the figure.
+* `this_pull_request_first_version_<N>_nodes_run<i>`: the same source with the first version of the pull request, in which the first k-point group still received all real-space matrices and passed them on to the other groups (`rskp_capture`). Not shown in the first figure.
 * All outputs print the same revision, because the changes were not yet committed when the programs were built. All runs with the same cell and number of nodes were done in one job, one after the other.
 * `run.out`: output of CP2K, `memory_per_rank_kB.txt`: largest memory of every MPI rank.
 
@@ -35,5 +39,6 @@ In both folders:
 
 `regtests_RSKP_TRANSFORM_FFT/energies_GEMM_FFT.txt`: 130 inputs of the CP2K regtests, run with the pull request on 4 MPI ranks with the full k-point grid and `PARALLEL_GROUP_SIZE 2`: total energy (hartree) with `RSKP_TRANSFORM GEMM` and `FFT`, and the difference. 120 agree within 10⁻⁹ hartree. Without numbers (8): the input needs a restart file or was made invalid by the changed keywords, not tested. The two inputs with LRI (`cc2_lri*`) differ by 1.2·10⁻⁴ hartree, in the same way with the current CP2K master.
 
+* `steps.py`, `read_times.py`, `all_steps.py`: read the times of the expensive steps from all outputs (`steps.json`) and draw the figures with the three versions.
 * `figure.py`: reads the run times from all outputs and draws the figure (mean of the runs).
 * `regtests`: results of 23 regtest directories with k-points on 2, 4 and 6 MPI ranks and on 2 MPI ranks with 2 threads. With 6 ranks, two tests fail in the same way with the current CP2K master: `Al-kpoint-lan-smear-pgs2.inp` asks for three groups of 2 ranks for two k-points, which CP2K does not allow, and `LiH_gpw_none.inp` gives an energy with a relative difference of 2·10⁻¹⁰ (limit 10⁻¹⁰). The `current_cp2k_master` files are the same two directories with the current CP2K master.
