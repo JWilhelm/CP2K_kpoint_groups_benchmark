@@ -1,0 +1,268 @@
+*************************** Testing started ****************************
+
+----------------------------- Settings ---------------------------------
+MPI ranks:      6
+OpenMP threads: 1
+GPU devices:    0
+Workers:        1
+Timeout [s]:    150
+Work base dir:  <path>
+MPI exec:       mpiexec -n {N} --bind-to none
+Smoke test:     False
+Valgrind:       False
+Keepalive:      False
+Flag slow:      False
+Debug:          False
+Binary dir:     <path>
+CP2K data dir:  <path>
+VERSION:        psmp
+Flags:          omp,libint,fftw3,libxc,libxc_gpu,parallel,scalapack,spglib,openblas,libwignernj
+------------------------------------------------------------------------
+Copying test files ... done
+Warning: Could not find <path> skipping unittests.
+Skipping QS/regtest-prokyon because its requirements are not satisfied.
+Skipping QS/regtest-libgint because its requirements are not satisfied.
+Skipping MIMIC/regtest-qmmm because its requirements are not satisfied.
+Skipping QS/regtest-cusolver because its requirements are not satisfied.
+Skipping QS/regtest-dlaf because its requirements are not satisfied.
+Skipping QS/regtest-dlaf-2 because its requirements are not satisfied.
+Skipping QS/regtest-openpmd because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-cuda because its requirements are not satisfied.
+Skipping QS/regtest-pexsi because its requirements are not satisfied.
+Skipping Fist/regtest-deepmd because its requirements are not satisfied.
+Skipping Fist/regtest-quip because its requirements are not satisfied.
+Skipping QS/regtest-skala-cuda because its requirements are not satisfied.
+Skipping QS/regtest-ec because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m1 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m3 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m4 because its requirements are not satisfied.
+Skipping QS/regtest-gpw-1 because its requirements are not satisfied.
+Skipping SIRIUS/regtest-1 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-base because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-m2 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-gth because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-1 because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0 because its requirements are not satisfied.
+Skipping QS/regtest-libxc because its requirements are not satisfied.
+Skipping QS/regtest-gapw because its requirements are not satisfied.
+Skipping QS/regtest-gw-kpoints because its requirements are not satisfied.
+Skipping QS/regtest-dft-d4-auto-ref because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1-grad because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-coords because its requirements are not satisfied.
+Skipping QS/regtest-dft-vdw-corr-4 because its requirements are not satisfied.
+Skipping QS/regtest-mp2-grad-1 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-mol because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-ecp because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1-periodic because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3-lib-ref because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gpw-mech because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3bj-s-ref because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-cdft because its requirements are not satisfied.
+Skipping DFTB/regtest-scc-1-4 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-5 because its requirements are not satisfied.
+Skipping xTB/regtest-3-spglib because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-3 because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3bj-lib-ref because its requirements are not satisfied.
+Skipping QS/regtest-smeagol-2 because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-2 because its requirements are not satisfied.
+Skipping QS/regtest-skala-native-gapw-ae-kp because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn1 because its requirements are not satisfied.
+Skipping QS/regtest-dft-d3-s-ref because its requirements are not satisfied.
+Skipping QS/regtest-elpa because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-gfn2-4 because its requirements are not satisfied.
+Skipping QS/regtest-gapw-lsroks-skala because its requirements are not satisfied.
+Skipping xTB/regtest-tblite-ipea1 because its requirements are not satisfied.
+Skipping QS/regtest-elpa-qr because its requirements are not satisfied.
+Skipping QS/regtest-rpa-sigma because its requirements are not satisfied.
+Skipping QS/regtest-pao-5 because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-api because its requirements are not satisfied.
+Skipping LIBTEST/libvori because its requirements are not satisfied.
+Skipping LIBTEST/libbqb because its requirements are not satisfied.
+Skipping QS/regtest-as-ensemble because its requirements are not satisfied.
+Skipping xTB/regtest-stda because its requirements are not satisfied.
+Skipping xTB/regtest-gfn0-d because its requirements are not satisfied.
+Skipping QS/regtest-as-fci because its requirements are not satisfied.
+Skipping QS/regtest-trexio because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-gth because its requirements are not satisfied.
+Skipping QS/regtest-as-qcschema because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gradients because its requirements are not satisfied.
+Skipping Fist/regtest-ace because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-ecp because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-api-debug because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gapw-base because its requirements are not satisfied.
+Skipping QS/regtest-rtbse-gxac because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-model because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-gpw-nlcc because its requirements are not satisfied.
+Skipping QS/regtest-gapw-lsroks-gauxc-pbe because its requirements are not satisfied.
+Skipping Fist/regtest-nequip because its requirements are not satisfied.
+Skipping QS/regtest-gauxc-skala because its requirements are not satisfied.
+Skipping QS/regtest-trexio-2 because its requirements are not satisfied.
+Skipping Fist/regtest-allegro because its requirements are not satisfied.
+Skipping QMMM/xTB/regtest-tblite because its requirements are not satisfied.
+Skipping QS/regtest-eht-guess because its requirements are not satisfied.
+Skipping QS/regtest-elpa-2 because its requirements are not satisfied.
+Skipping Fist/regtest-mace because its requirements are not satisfied.
+Skipping Fist/regtest-plumed2 because its requirements are not satisfied.
+Skipping 466 test directories because of --restrictdir.
+Launched 1 test directories and 1 worker...
+
+>>> QS/regtest-kp-5
+    Al-kpoint-dav-smear.inp                                                               -8.159987271           OK (   5.74 sec)
+    Al-kpoint-dav-smear-adapt.inp                                                         -8.159987272           OK (   5.02 sec)
+    Al-kpoint-dav-smear-auto.inp                                                          -8.173546887           OK (   4.92 sec)
+    he_dav.inp:E_total                                                                    -2.894663581           OK (   4.00 sec)
+    he_dav.inp:N_special_kpoints                                                                     4           OK
+    he_dav_full_all.inp:E_total                                                           -2.894663581           OK (   4.14 sec)
+    he_dav_full_all.inp:N_special_kpoints                                                            4           OK
+    he_dav_s_inverse.inp:E_total                                                          -2.894663581           OK (   3.77 sec)
+    he_dav_s_inverse.inp:N_special_kpoints                                                           4           OK
+    he_dav_single_inverse.inp:E_total                                                     -2.894663581           OK (   4.04 sec)
+    he_dav_single_inverse.inp:N_special_kpoints                                                      4           OK
+    he_dav_geo_opt.inp:E_total                                                            -2.894663581           OK (   4.96 sec)
+    he_dav_geo_opt.inp:N_special_kpoints                                                             4           OK
+    he_dav_geo_opt_aspc.inp:E_total                                                       -2.894663581           OK (   5.34 sec)
+    he_dav_geo_opt_aspc.inp:N_special_kpoints                                                        4           OK
+    he_dav_restart.inp                                                                    -2.894663581           OK (   4.06 sec)
+    he_dav_none.inp:E_total                                                               -2.894663581           OK (   4.38 sec)
+    he_dav_none.inp:N_special_kpoints                                                                4           OK
+    li_dav_uks.inp:E_total                                                                -7.304793044           OK (   4.97 sec)
+    li_dav_uks.inp:N_special_kpoints                                                                 1           OK
+    he_lan.inp:E_total                                                                    -2.894663581           OK (   4.06 sec)
+    he_lan.inp:N_special_kpoints                                                                     4           OK
+    he_lan_adapt.inp:E_total                                                              -2.894663581           OK (   3.75 sec)
+    he_lan_adapt.inp:N_special_kpoints                                                               4           OK
+    h2_lan_minbasis.inp                                                                     -1.1282319           OK (   4.23 sec)
+    Al-kpoint-lan-smear.inp                                                               -8.159987272           OK (   5.27 sec)
+    Al-kpoint-lan-smear-auto.inp                                                          -8.173546887           OK (   5.11 sec)
+    Al-kpoint-lan-smear-block4.inp                                                        -8.159987272           OK (   4.83 sec)
+    Al-kpoint-lan-smear-global.inp                                                        -8.159987272           OK (   4.72 sec)
+    Al-kpoint-lan-smear-deep.inp                                                          -8.159987272           OK (   5.83 sec)
+    Al-kpoint-lan-smear-pgs2.inp                                                                     - RUNTIME FAIL (   3.50 sec)
+    he_lan_uneven.inp                                                                     -2.896729165           OK (   4.08 sec)
+<<< QS/regtest-kp-5 (1 of 1) done in 100.72 sec
+------------------------------- Errors ---------------------------------
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+QS/regtest-kp-5/Al-kpoint-lan-smear-pgs2.inp.out
+                             - Non-local part of the GTH pseudopotential:      2
+
+
+ SCF PARAMETERS         Density guess:                                    ATOMIC
+                        --------------------------------------------------------
+                        max_scf:                                             100
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-11
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       1.00E-01
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        SCF update method:                                MIXING
+                        added MOs                                        12    0
+                        --------------------------------------------------------
+                        Mixing method:                            BROYDEN_MIXING
+                                                charge density mixing in g-space
+                        --------------------------------------------------------
+                        Smear method:                                FERMI_DIRAC
+                        Electronic temperature [K]:                        300.0
+                        Electronic temperature [a.u.]:                  9.50E-04
+                        Accuracy threshold:                             1.00E-10
+                        --------------------------------------------------------
+                        No outer SCF
+
+ *******************************************************************************
+  **                     Crystal Symmetry Analysis by K290                    **
+ *******************************************************************************
+
+ KPSYM| THE CRYSTAL SYSTEM IS CUBIC WITH  6 OPERATIONS:
+    1            3[-1-1-1]    3[ 11 1]    -2[-11 0]    -2[ 0-11] 
+   -2[-10 1] 
+ KPSYM| THE SPACE GROUP OF THE CRYSTAL IS SYMMORPHIC
+ KPSYM| POINT GROUP: GROUP ORDER= 6    SUBGROUP OF m3m([INDEX=32]
+ KPSYM| NUMBER OF PRIMITIVE CELL:                               1
+
+ *******************************************************************************
+ **                              Finished K290                                **
+ *******************************************************************************
+
+ Crystal Symmetry Information
+       International Symbol:                                                 R3m
+       Point Group Symbol:                                                    3m
+       Schoenflies Symbol:                                                 C3v^5
+       Number of Symmetry Operations:                                          6
+
+ K-point Symmetry Information
+       Number of Special K-points:                                             2
+                   Wavevector Basis                                       Weight
+          1  -0.33333   0.00000   0.00000                                      2
+          2   0.00000   0.00000   0.00000                                      1
+
+       K-point Mesh:                                               3     1     1
+                   Wavevector Basis                   Special Points    Rotation
+          1  -0.33333   0.00000   0.00000              1           1           1
+          2   0.00000   0.00000   0.00000              2           2           1
+          3   0.33333   0.00000   0.00000              1           1          -1
+
+       Atom Transformation Table
+          Rot=    1     1    2    3    4
+          Rot=    5     1    4    2    3
+          Rot=    9     1    3    4    2
+          Rot=   37     1    3    2    4
+          Rot=   41     1    2    4    3
+          Rot=   45     1    4    3    2
+
+ *******************************************************************************
+ *   ___                                                                       *
+ *  /   \                                                                      *
+ * [ABORT]                                                                     *
+ *  \___/          Too many kpoint groups. Increase PARALLEL_GROUP_SIZE.       *
+ *    |                                                                        *
+ *  O/|                                                                        *
+ * /| |                                                                        *
+ * / \                                                    kpoint_methods.F:998 *
+ *******************************************************************************
+
+
+ ===== Routine Calling Stack ===== 
+
+            2 kpoint_env_initialize
+            1 CP2K
+--------------------------------------------------------------------------
+MPI_ABORT was invoked on rank 0 in communicator MPI_COMM_WORLD
+  Proc: [[21971,1],0]
+  Errorcode: 1
+
+NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes.
+You may or may not see output from other processes, depending on
+exactly when Open MPI kills them.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+prterun has exited due to process rank 0 with PID 0 on node <node> calling
+"abort". This may have caused other processes in the application to be
+terminated by signals sent by prterun (as reported here).
+--------------------------------------------------------------------------
+ 
+
+Runtime failure with code 1.
+
+------------------------------- Timings --------------------------------
+Plot: name="timings", title="Timing Distribution", ylabel="time [s]"
+PlotPoint: name="100th_percentile", plot="timings", label="100th %ile", y=5.83, yerr=0.0
+PlotPoint: name="99th_percentile", plot="timings", label="99th %ile", y=5.82, yerr=0.0
+PlotPoint: name="98th_percentile", plot="timings", label="98th %ile", y=5.80, yerr=0.0
+PlotPoint: name="95th_percentile", plot="timings", label="95th %ile", y=5.72, yerr=0.0
+PlotPoint: name="90th_percentile", plot="timings", label="90th %ile", y=5.34, yerr=0.0
+PlotPoint: name="80th_percentile", plot="timings", label="80th %ile", y=5.09, yerr=0.0
+
+------------------------------- Summary --------------------------------
+Number of FAILED  tests 1
+Number of WRONG   tests 0
+Number of CORRECT tests 31
+Total number of   tests 32
+
+Summary: correct: 31 / 32; failed: 1; 2min
+Status: FAILED
+
+*************************** Testing ended ******************************
+REGM_DONE
