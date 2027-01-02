@@ -22,5 +22,18 @@ In both folders:
 
 `MoS2_same_cores`: why the calculation is also faster on one node. If the pull request is run with every rank on the core on which the same member of the same k-point group runs with the current CP2K master, the diagonalization takes as long as with the current CP2K master (27 atoms 9.9 s, 108 atoms 36 s). The gain on one node comes only from the ranks of a group being on neighboring cores.
 
+`MoS2_RSKP_TRANSFORM_FFT`, `MoS2_27_atoms_RSKP_TRANSFORM_FFT`: the two MoS₂ cells with `RSKP_TRANSFORM FFT`. In the first version of the pull request, the complete density matrix of every cell R was still summed over all k-point groups and passed through the first group. Time of `kpoint_density_transform` (mean of two runs):
+
+| System | Nodes | Current CP2K master | First version | Pull request |
+|---|---|---|---|---|
+| 27 atoms | 1 | 2.9 s | 7.2 s | 2.8 s |
+| 27 atoms | 4 | 4.2 s | 7.5 s | 4.5 s |
+| 108 atoms | 1 | 4.1 s | 6.7 s | 2.1 s |
+| 108 atoms | 4 | 3.9 s | 11.8 s | 5.0 s |
+
+`GaAs_RSKP_TRANSFORM_FFT`: GaAs, two atoms, 12×12×12 k-points, groups of two MPI ranks, `RSKP_TRANSFORM FFT`.
+
+`regtests_RSKP_TRANSFORM_FFT/energies_GEMM_FFT.txt`: 130 inputs of the CP2K regtests, run with the pull request on 4 MPI ranks with the full k-point grid and `PARALLEL_GROUP_SIZE 2`: total energy (hartree) with `RSKP_TRANSFORM GEMM` and `FFT`, and the difference. 120 agree within 10⁻⁹ hartree. Without numbers (8): the input needs a restart file or was made invalid by the changed keywords, not tested. The two inputs with LRI (`cc2_lri*`) differ by 1.2·10⁻⁴ hartree, in the same way with the current CP2K master.
+
 * `figure.py`: reads the run times from all outputs and draws the figure (mean of the runs).
 * `regtests`: results of 23 regtest directories with k-points on 2, 4 and 6 MPI ranks and on 2 MPI ranks with 2 threads. With 6 ranks, two tests fail in the same way with the current CP2K master: `Al-kpoint-lan-smear-pgs2.inp` asks for three groups of 2 ranks for two k-points, which CP2K does not allow, and `LiH_gpw_none.inp` gives an energy with a relative difference of 2·10⁻¹⁰ (limit 10⁻¹⁰). The `current_cp2k_master` files are the same two directories with the current CP2K master.
